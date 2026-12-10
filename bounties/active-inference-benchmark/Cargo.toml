@@ -1,0 +1,6 @@
+[package]
+name = "active-inference-benchmark"
+version = "0.1.0"
+edition = "2021"
+description = "Reference fixtures, tests, and benchmarks for categorical belief updates and expected free energy planning."
+license = "Apache-2.0 OR MIT"
