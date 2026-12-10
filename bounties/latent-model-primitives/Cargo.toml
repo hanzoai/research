@@ -1,0 +1,6 @@
+[package]
+name = "latent-model-primitives"
+version = "0.1.0"
+edition = "2021"
+description = "Native Rust latent-model inference, action-conditioned transition, and training primitives."
+license = "Apache-2.0 OR MIT"
