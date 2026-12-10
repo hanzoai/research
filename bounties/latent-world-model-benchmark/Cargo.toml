@@ -1,0 +1,6 @@
+[package]
+name = "latent-world-model-benchmark"
+version = "0.1.0"
+edition = "2021"
+description = "Reproducible sandbox benchmark for action-conditioned latent world models (hanzoai/research#4)."
+license = "Apache-2.0 OR MIT"
