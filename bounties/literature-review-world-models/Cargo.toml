@@ -1,0 +1,8 @@
+[package]
+name = "literature-review-world-models"
+version = "0.1.0"
+edition = "2021"
+description = "Evidence-based literature survey: active inference, latent world models, JEPA, object-centric state, continual learning, and test-time adaptation (hanzoai/research#9)."
+license = "Apache-2.0 OR MIT"
+
+[dependencies]
