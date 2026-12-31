@@ -65,6 +65,14 @@ Only the per-org key (`Authorization: Bearer`), from `Config.Key` or `$HANZO_API
 principal + project scope; the client never sends `X-User-Id`/`X-Org-Id`. Base defaults to
 `api.hanzo.ai`, no `/api/` prefix.
 
+## Plugin
+
+The standalone `/v1/research` Hanzo Cloud plugin (extracted from `hanzoai/cloud/apps/research`)
+lives in `plugin/research` (with embedded UI under `plugin/research/ui`) and its standalone
+entrypoint lives in `cmd/plugin`. The root package `github.com/hanzoai/research` remains
+stdlib-only with zero third-party imports.
+
 ## Build
 
-Standalone module. `GOWORK=off go test ./...` (not in the parent `go.work`).
+Standalone module. `GOWORK=off go test -p 2 -race -count=1 ./...` and
+`GOWORK=off CGO_ENABLED=0 go build -trimpath -ldflags='-s -w' ./cmd/plugin`.

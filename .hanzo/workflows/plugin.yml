@@ -1,0 +1,13 @@
+name: Plugin release
+on:
+  push:
+    tags: ['v*']
+jobs:
+  release:
+    if: github.ref_type == 'tag'
+    uses: hanzoai/ci/.github/workflows/plugin.yml@main
+    with:
+      name: research
+      main: ./cmd/plugin
+      host: hanzoai/cloud
+    secrets: inherit
